@@ -1,0 +1,782 @@
+{
+  "companyLevel": [
+    {
+      "name": "Siemens AG",
+      "currency": "USD",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 19614.23675757,
+          "Orders/Order intake": 23918.425990254,
+          "EBIT / Operating profit": null,
+          "Operating Margin": null,
+          "Net income": 2596.440808314,
+          "EPS (basic)": 3.194428809154,
+          "Operating cash flow": 1137.393610794,
+          "Free cash flow": -156.958107612
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 19930.952638116,
+          "Orders/Order intake": 21254.720034834,
+          "EBIT / Operating profit": null,
+          "Operating Margin": null,
+          "Net income": 2139.712122432,
+          "EPS (basic)": 2.51375552922,
+          "Operating cash flow": 2364.872154528,
+          "Free cash flow": 1403.603409234
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 20250.7232382,
+          "Orders/Order intake": 21195.756989316,
+          "EBIT / Operating profit": null,
+          "Operating Margin": null,
+          "Net income": 2282.22436494,
+          "EPS (basic)": 2.66795242662,
+          "Operating cash flow": 3075.10982506,
+          "Free cash flow": 2235.080552712
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 23211.019397349,
+          "Orders/Order intake": 25577.738111547,
+          "EBIT / Operating profit": null,
+          "Operating Margin": null,
+          "Net income": 2343.296898459,
+          "EPS (basic)": 2.76600490632,
+          "Operating cash flow": 5519.741242491,
+          "Free cash flow": 4181.351771691
+        },
+        {
+          "name": "Q1'25",
+          "Revenue": 19000.931779286,
+          "Orders/Order intake": 20773.37199103,
+          "EBIT / Operating profit": null,
+          "Operating Margin": null,
+          "Net income": null,
+          "EPS (basic)": null,
+          "Operating cash flow": null,
+          "Free cash flow": null
+        }
+      ]
+    },
+    {
+      "name": "Siemens Energy",
+      "currency": "EUR",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 7649.0,
+          "Orders/Order intake": 15381.0,
+          "EBIT / Operating profit": 208.0,
+          "Operating Margin": 0.027,
+          "Net income": 1582.0,
+          "EPS (basic)": 1.79,
+          "Operating cash flow": -101.0,
+          "Free cash flow": -283.0
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 8276.0,
+          "Orders/Order intake": 9474.0,
+          "EBIT / Operating profit": 170.0,
+          "Operating Margin": 0.021,
+          "Net income": 108.0,
+          "EPS (basic)": 0.06,
+          "Operating cash flow": 200.0,
+          "Free cash flow": -68.0
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 8800.0,
+          "Orders/Order intake": 10363.0,
+          "EBIT / Operating profit": 119.0,
+          "Operating Margin": 0.014,
+          "Net income": -102.0,
+          "EPS (basic)": -0.16,
+          "Operating cash flow": 555.0,
+          "Free cash flow": 479.0
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 9741.0,
+          "Orders/Order intake": 15004.0,
+          "EBIT / Operating profit": 348.0,
+          "Operating Margin": 0.036,
+          "Net income": 290.0,
+          "EPS (basic)": 0.04,
+          "Operating cash flow": 1144.0,
+          "Free cash flow": 774.0
+        },
+        {
+          "name": "Q1'25",
+          "Revenue": 9015.0,
+          "Orders/Order intake": 15152.0,
+          "EBIT / Operating profit": 472.0,
+          "Operating Margin": 0.052,
+          "Net income": -1392.0,
+          "EPS (basic)": -1.8,
+          "Operating cash flow": 331.0,
+          "Free cash flow": 16.0
+        }
+      ]
+    },
+    {
+      "name": "Hitachi",
+      "currency": "JPY",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 2336338.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 139589.0,
+          "Operating Margin": 0.06,
+          "Net income": 70014.0,
+          "EPS (basic)": 74.39,
+          "Operating cash flow": 128213.0,
+          "Free cash flow": 25759.0
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 2577604.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 208401.0,
+          "Operating Margin": 0.081,
+          "Net income": 134262.0,
+          "EPS (basic)": 144.51,
+          "Operating cash flow": 333831.0,
+          "Free cash flow": 242045.0
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 2521997.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 205834.0,
+          "Operating Margin": 0.082,
+          "Net income": 128212.0,
+          "EPS (basic)": 137.99,
+          "Operating cash flow": 81093.0,
+          "Free cash flow": -46048.0
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 3020275.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 222530.0,
+          "Operating Margin": 0.074,
+          "Net income": 257041.0,
+          "EPS (basic)": 282.68,
+          "Operating cash flow": 454359.0,
+          "Free cash flow": 328080.0
+        },
+        {
+          "name": "Q1'25",
+          "Revenue": 2211425.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 197669.0,
+          "Operating Margin": 0.089,
+          "Net income": 175317.0,
+          "EPS (basic)": 194.27,
+          "Operating cash flow": 73292.0,
+          "Free cash flow": -32947.0
+        },
+        {
+          "name": "Q2'25",
+          "Revenue": 2382503.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 182181.0,
+          "Operating Margin": 0.076,
+          "Net income": 117865.0,
+          "EPS (basic)": 130.68,
+          "Operating cash flow": 287396.0,
+          "Free cash flow": 129215.0
+        },
+        {
+          "name": "Q3'25",
+          "Revenue": 2356877.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 218706.0,
+          "Operating Margin": 0.093,
+          "Net income": 139886.0,
+          "EPS (basic)": 155.67,
+          "Operating cash flow": 204505.0,
+          "Free cash flow": 78007.0
+        }
+      ]
+    },
+    {
+      "name": "ABB Ltd",
+      "currency": "USD",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 7870.0,
+          "Orders/Order intake": 8974.0,
+          "EBIT / Operating profit": 1376.0,
+          "Operating Margin": 0.175,
+          "Net income": 905.0,
+          "EPS (basic)": 0.49,
+          "Operating cash flow": 726.0,
+          "Free cash flow": 551.0
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 8239.0,
+          "Orders/Order intake": 8435.0,
+          "EBIT / Operating profit": 1520.0,
+          "Operating Margin": 0.184,
+          "Net income": 1100.0,
+          "EPS (basic)": 0.59,
+          "Operating cash flow": 1121.0,
+          "Free cash flow": 918.0
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 8151.0,
+          "Orders/Order intake": 8193.0,
+          "EBIT / Operating profit": 1545.0,
+          "Operating Margin": 0.19,
+          "Net income": 947.0,
+          "EPS (basic)": 0.51,
+          "Operating cash flow": 1591.0,
+          "Free cash flow": 1345.0
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 8245.0,
+          "Orders/Order intake": 7649.0,
+          "EBIT / Operating profit": 1333.0,
+          "Operating Margin": 0.162,
+          "Net income": 832.0,
+          "EPS (basic)": 0.46,
+          "Operating cash flow": 1709.0,
+          "Free cash flow": 1448.0
+        }
+      ]
+    },
+    {
+      "name": "Eaton",
+      "currency": "USD",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 5937.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1289.0,
+          "Operating Margin": 0.217,
+          "Net income": 821.0,
+          "EPS (basic)": 2.06,
+          "Operating cash flow": 461.0,
+          "Free cash flow": 292.0
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 6352.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1421.0,
+          "Operating Margin": 0.224,
+          "Net income": 988.0,
+          "EPS (basic)": 2.48,
+          "Operating cash flow": 946.0,
+          "Free cash flow": 759.0
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 6347.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1461.0,
+          "Operating Margin": 0.23,
+          "Net income": 982.0,
+          "EPS (basic)": 2.47,
+          "Operating cash flow": 1324.0,
+          "Free cash flow": 1126.0
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 6223.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1419.0,
+          "Operating Margin": 0.228,
+          "Net income": 951.0,
+          "EPS (basic)": 2.39,
+          "Operating cash flow": 1605.0,
+          "Free cash flow": 1342.0
+        },
+        {
+          "name": "Q1'25",
+          "Revenue": null,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": null,
+          "Operating Margin": null,
+          "Net income": null,
+          "EPS (basic)": null,
+          "Operating cash flow": 331.0,
+          "Free cash flow": 91.0
+        },
+        {
+          "name": "Q2'25",
+          "Revenue": null,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": null,
+          "Operating Margin": null,
+          "Net income": null,
+          "EPS (basic)": null,
+          "Operating cash flow": 913.0,
+          "Free cash flow": 716.0
+        },
+        {
+          "name": "Q3'25",
+          "Revenue": null,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": null,
+          "Operating Margin": null,
+          "Net income": null,
+          "EPS (basic)": null,
+          "Operating cash flow": 1444.0,
+          "Free cash flow": 1172.0
+        },
+        {
+          "name": "Q4'25",
+          "Revenue": null,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": null,
+          "Operating Margin": null,
+          "Net income": null,
+          "EPS (basic)": null,
+          "Operating cash flow": 1928.0,
+          "Free cash flow": 1573.0
+        }
+      ]
+    },
+    {
+      "name": "Schneider Electric",
+      "currency": "EUR",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 9086.5,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1549.0,
+          "Operating Margin": 0.17,
+          "Net income": 1110.0,
+          "EPS (basic)": 2.13,
+          "Operating cash flow": 1023.0,
+          "Free cash flow": null
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 9086.5,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1549.0,
+          "Operating Margin": 0.17,
+          "Net income": 1110.0,
+          "EPS (basic)": 2.13,
+          "Operating cash flow": 1023.0,
+          "Free cash flow": null
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 9990.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1766.0,
+          "Operating Margin": 0.177,
+          "Net income": 1099.0,
+          "EPS (basic)": 2.14,
+          "Operating cash flow": 2072.0,
+          "Free cash flow": null
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 9990.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1766.0,
+          "Operating Margin": 0.177,
+          "Net income": 1099.0,
+          "EPS (basic)": 2.14,
+          "Operating cash flow": 2072.0,
+          "Free cash flow": null
+        },
+        {
+          "name": "Q1'25",
+          "Revenue": 9668.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1649.0,
+          "Operating Margin": 0.171,
+          "Net income": 1012.0,
+          "EPS (basic)": 1.95,
+          "Operating cash flow": 1139.0,
+          "Free cash flow": null
+        },
+        {
+          "name": "Q2'25",
+          "Revenue": 9668.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1649.0,
+          "Operating Margin": 0.171,
+          "Net income": 1012.0,
+          "EPS (basic)": 1.95,
+          "Operating cash flow": 1139.0,
+          "Free cash flow": null
+        },
+        {
+          "name": "Q3'25",
+          "Revenue": 9721.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": null,
+          "Operating Margin": null,
+          "Net income": null,
+          "EPS (basic)": null,
+          "Operating cash flow": null,
+          "Free cash flow": null
+        }
+      ]
+    },
+    {
+      "name": "GE Vernova",
+      "currency": "USD",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 7258.0,
+          "Orders/Order intake": 9741.0,
+          "EBIT / Operating profit": 106.0,
+          "Operating Margin": 0.015,
+          "Net income": -77.0,
+          "EPS (basic)": -0.41,
+          "Operating cash flow": -804.0,
+          "Free cash flow": -922.0
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 8202.0,
+          "Orders/Order intake": 11802.0,
+          "EBIT / Operating profit": 445.0,
+          "Operating Margin": 0.054,
+          "Net income": 1289.0,
+          "EPS (basic)": 4.65,
+          "Operating cash flow": 1060.0,
+          "Free cash flow": 821.0
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 8910.0,
+          "Orders/Order intake": 9412.0,
+          "EBIT / Operating profit": 284.0,
+          "Operating Margin": 0.032,
+          "Net income": -99.0,
+          "EPS (basic)": -0.36,
+          "Operating cash flow": 1126.0,
+          "Free cash flow": 969.0
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 10090.0,
+          "Orders/Order intake": 10850.0,
+          "EBIT / Operating profit": 472.0,
+          "Operating Margin": 0.047,
+          "Net income": 272.0,
+          "EPS (basic)": 0.98,
+          "Operating cash flow": 2420.0,
+          "Free cash flow": 2139.0
+        }
+      ]
+    }
+  ],
+  "segmentLevel": [
+    {
+      "name": "Siemens AG (Smart Infrastructure)",
+      "currency": "USD",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 5335.470320021999,
+          "Orders/Order intake": 6445.230461165999,
+          "EBIT / Operating profit": 884.2710287999999,
+          "Operating Margin": 0.166
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 5555.076060066,
+          "Orders/Order intake": 6573.524652161999,
+          "EBIT / Operating profit": 1186.7515374,
+          "Operating Margin": 0.214
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 5803.064394608001,
+          "Orders/Order intake": 6421.300760134001,
+          "EBIT / Operating profit": 1000.750026692,
+          "Operating Margin": 0.172
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 6665.179564584,
+          "Orders/Order intake": 6810.171757254,
+          "EBIT / Operating profit": 1182.243997232353,
+          "Operating Margin": 0.177
+        },
+        {
+          "name": "Q1'25",
+          "Revenue": 5472.6162145319995,
+          "Orders/Order intake": 6414.742728951999,
+          "EBIT / Operating profit": 927.632260352,
+          "Operating Margin": 0.169
+        }
+      ]
+    },
+    {
+      "name": "Siemens Energy (Grid Technologies)",
+      "currency": "EUR",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 1827.0,
+          "Orders/Order intake": 7714.0,
+          "EBIT / Operating profit": 218.0,
+          "Operating Margin": 0.119
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 2191.0,
+          "Orders/Order intake": 3719.0,
+          "EBIT / Operating profit": 223.0,
+          "Operating Margin": 0.102
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 2277.0,
+          "Orders/Order intake": 3020.0,
+          "EBIT / Operating profit": 224.0,
+          "Operating Margin": 0.098
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 2640.0,
+          "Orders/Order intake": 3439.0,
+          "EBIT / Operating profit": 269.0,
+          "Operating Margin": 0.102
+        },
+        {
+          "name": "Q1'25",
+          "Revenue": 2043.0,
+          "Orders/Order intake": 5693.0,
+          "EBIT / Operating profit": 242.0,
+          "Operating Margin": 0.118
+        }
+      ]
+    },
+    {
+      "name": "Hitachi (Green Energy & Mobility)",
+      "currency": "JPY",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 638605.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 33170.0,
+          "Operating Margin": 0.052
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 778931.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 57920.0,
+          "Operating Margin": 0.074
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 737877.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 58157.0,
+          "Operating Margin": 0.079
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 965747.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 69252.0,
+          "Operating Margin": 0.072
+        },
+        {
+          "name": "Q1'25",
+          "Revenue": 654271.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 51221.0,
+          "Operating Margin": 0.078
+        }
+      ]
+    },
+    {
+      "name": "ABB (Electrification)",
+      "currency": "USD",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 3652.0,
+          "Orders/Order intake": 3986.0,
+          "EBIT / Operating profit": 782.0,
+          "Operating Margin": 0.214
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 3730.0,
+          "Orders/Order intake": 3950.0,
+          "EBIT / Operating profit": 813.0,
+          "Operating Margin": 0.218
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 3680.0,
+          "Orders/Order intake": 3766.0,
+          "EBIT / Operating profit": 841.0,
+          "Operating Margin": 0.229
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 3724.0,
+          "Orders/Order intake": 3617.0,
+          "EBIT / Operating profit": 732.0,
+          "Operating Margin": 0.197
+        }
+      ]
+    },
+    {
+      "name": "Eaton (Electricals)",
+      "currency": "USD",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 4190.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1059.0,
+          "Operating Margin": 0.2375
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 4483.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1164.0,
+          "Operating Margin": 0.2445
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 4536.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1186.0,
+          "Operating Margin": 0.244
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 4474.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1195.0,
+          "Operating Margin": 0.2465
+        },
+        {
+          "name": "Q1'25",
+          "Revenue": 4620.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1204.0,
+          "Operating Margin": 0.243
+        },
+        {
+          "name": "Q2'25",
+          "Revenue": 5103.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1340.0,
+          "Operating Margin": 0.248
+        },
+        {
+          "name": "Q3'25",
+          "Revenue": 5134.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1364.0,
+          "Operating Margin": 0.247
+        },
+        {
+          "name": "Q4'25",
+          "Revenue": 5234.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1386.0,
+          "Operating Margin": 0.2475
+        }
+      ]
+    },
+    {
+      "name": "Schneider Electric (Energy Management)",
+      "currency": "EUR",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 7136.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1605.6,
+          "Operating Margin": 0.225
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 7136.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1605.6,
+          "Operating Margin": 0.225
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 7964.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1847.648,
+          "Operating Margin": 0.232
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 7964.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1847.648,
+          "Operating Margin": 0.232
+        },
+        {
+          "name": "Q1'25",
+          "Revenue": 7724.0,
+          "Orders/Order intake": null,
+          "EBIT / Operating profit": 1722.452,
+          "Operating Margin": 0.223
+        }
+      ]
+    },
+    {
+      "name": "GE Vernova (Electrification)",
+      "currency": "USD",
+      "data": [
+        {
+          "name": "Q1'24",
+          "Revenue": 1622.0,
+          "Orders/Order intake": 2068.0,
+          "EBIT / Operating profit": 112.0,
+          "Operating Margin": 0.069
+        },
+        {
+          "name": "Q2'24",
+          "Revenue": 1841.0,
+          "Orders/Order intake": 2843.0,
+          "EBIT / Operating profit": 182.0,
+          "Operating Margin": 0.099
+        },
+        {
+          "name": "Q3'24",
+          "Revenue": 1943.0,
+          "Orders/Order intake": 2217.0,
+          "EBIT / Operating profit": 194.0,
+          "Operating Margin": 0.1
+        },
+        {
+          "name": "Q4'24",
+          "Revenue": 2187.0,
+          "Orders/Order intake": 3317.0,
+          "EBIT / Operating profit": 236.0,
+          "Operating Margin": 0.108
+        }
+      ]
+    }
+  ]
+}
